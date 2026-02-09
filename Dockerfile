@@ -2,7 +2,7 @@ FROM subparticles/sdk-builder-base:latest
 
 RUN sdk update
 RUN sdk install java 21.0.10-zulu
-RUN sdk install gradle 8.14.3
+RUN sdk install gradle 9.3.1
 
 USER root
 RUN curl -L https://dl.google.com/android/repository/commandlinetools-linux-6858069_latest.zip -o commandlinetools-linux.zip
