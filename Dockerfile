@@ -1,4 +1,4 @@
-FROM subparticles/sdk-builder-base:latest
+FROM tdsdockerhub/sdk-builder-base:ubuntu26.04
 
 RUN sdk update
 RUN sdk install java 25.0.4-zulu
