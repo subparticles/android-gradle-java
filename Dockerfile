@@ -1,8 +1,8 @@
 FROM tdsdockerhub/sdk-builder-base:ubuntu26.04
 
 RUN sdk update
-RUN sdk install java 25.0.4-zulu
-RUN sdk install gradle 9.7.0
+RUN sdk install java 25.0.5.1+2-zulu
+RUN sdk install gradle 9.9.4
 
 USER root
 RUN curl -L https://dl.google.com/android/repository/commandlinetools-linux-11076708_latest.zip -o commandlinetools-linux.zip
